@@ -1,4 +1,4 @@
-![Disc Golf for GTA VI](images/banner.jpeg)
+![Disc Golf for GTA VI](Images/banner.jpeg)
 
 # Disc Golf for GTA VI
 
