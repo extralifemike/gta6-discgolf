@@ -1,3 +1,5 @@
+![Disc Golf for GTA VI](images/banner.jpeg)
+
 # Disc Golf for GTA VI
 
 A single-player disc golf mod for GTA VI, made with the VISE script extender.
