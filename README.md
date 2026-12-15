@@ -9,6 +9,18 @@ baskets with chains. You can also build your own courses in the game.
 
 Version 0.1.0. Made for GTA VI build 1.0.2.1 and VISE 0.6.0.
 
+## Screenshots
+
+![Disc golf in GTA VI](Images/shot1.jpeg)
+![Disc golf in GTA VI](Images/shot2.jpeg)
+![Disc golf in GTA VI](Images/shot3.jpeg)
+![Disc golf in GTA VI](Images/shot4.jpeg)
+![Disc golf in GTA VI](Images/shot5.jpeg)
+![Disc golf in GTA VI](Images/shot6.jpeg)
+![Disc golf in GTA VI](Images/shot7.jpeg)
+![Disc golf in GTA VI](Images/shot8.jpeg)
+
+
 ## What you need
 
 - GTA VI, build 1.0.2.1, on PC
