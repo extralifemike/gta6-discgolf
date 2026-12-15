@@ -20,6 +20,17 @@ Version 0.1.0. Made for GTA VI build 1.0.2.1 and VISE 0.6.0.
 ![Disc golf in GTA VI](Images/shot7.jpeg)
 ![Disc golf in GTA VI](Images/shot8.jpeg)
 
+## Known issues
+
+- **Pick up your last throw first:** if you throw your next disc before picking up the one in the basket, the disc stays stuck there and the next tee pad isn't marked.
+- **Cut-off text:** some words get cut off in the phone app.
+- **Basket colours:** baskets only show their colours when you're very close.
+- **Disc art:** discs don't have their own art yet. I'm still working on a way to bring custom textures into the game.
+- **Short throws:** throws under about 80 ft use the game's own disc flight, so flight numbers only change longer throws.
+- **Glide:** discs show a glide number, but it doesn't change the flight yet.
+- **Basket collision:** the basket has no solid body, so a disc can pass through the pole or cage instead of bouncing off.
+- **Tee pads:** some tee pads show small broken chunks along the edge.
+- **Trees and walls:** throws that hit trees or walls haven't been fully tested.
 
 ## What you need
 
